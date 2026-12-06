@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#060B18"/>
+  <circle cx="256" cy="256" r="176" stroke="url(#nikiGrad)" stroke-width="24"/>
+  <circle cx="256" cy="256" r="118" fill="#0F1A36" stroke="#38BDF8" stroke-width="6" stroke-opacity="0.45"/>
+  <rect x="234" y="182" width="44" height="94" rx="22" fill="#F8FAFC"/>
+  <path d="M196 250C196 283.137 222.863 310 256 310C289.137 310 316 283.137 316 250" stroke="#38BDF8" stroke-width="18" stroke-linecap="round"/>
+  <path d="M256 310V342M224 342H288" stroke="#8B5CF6" stroke-width="18" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="nikiGrad" x1="80" y1="80" x2="432" y2="432" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+</svg>

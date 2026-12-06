@@ -1,0 +1,6 @@
+{
+  "name": "NIKI — Personal AI Assistant",
+  "description": "Personal intelligent voice and mobile assistant featuring owner voice authentication, English and Hindi command processing, call management, WhatsApp notification assistance, document reading, Busy Mode automation, and Android Flutter/Kotlin architecture.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
